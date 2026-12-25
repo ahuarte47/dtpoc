@@ -1,0 +1,26 @@
+3:"$Sreact.fragment"
+4:"/dtpoc/_next/static/chunks/2lhkcac7no8-q.js"
+5:"/dtpoc/_next/static/chunks/1d-_n1wzwwv56.js"
+6:"/dtpoc/_next/static/chunks/21t81ly6lj47l.js"
+7:"/dtpoc/_next/static/chunks/42amghcbbt2wm.js"
+8:"/dtpoc/_next/static/chunks/01_qc09z7hlb4.js"
+9:I[37556,["$4","$5","$6","$7","$8"],"AppShell"]
+a:"/dtpoc/_next/static/chunks/0ol453udwtkl2.js"
+b:I[97367,["$a"],"OutletBoundary"]
+c:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$a"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$a"],"$12"]
+14:I[27201,["$a"],"IconMark"]
+f:X
+2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","$L9",null,{}],[["$","script","script-0",{"src":"/dtpoc/_next/static/chunks/21t81ly6lj47l.js","async":true}],["$","script","script-1",{"src":"/dtpoc/_next/static/chunks/42amghcbbt2wm.js","async":true}],["$","script","script-2",{"src":"/dtpoc/_next/static/chunks/01_qc09z7hlb4.js","async":true}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$f"}}]]
+1:[["children",{"s":"(main)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DiscoData"}],["$","meta","1",{"name":"description","content":"Build and explore data queries interactively."}],["$","link","2",{"rel":"icon","href":"/dtpoc/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L14","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$f"}},"a":"$@16","u":"$@17","b":"wRFgJcCmU4RlnCVi3_elu"}
+d:null
+17:true
+f:300
+f:C
+16:0
+15:"$undefined"
+e:"$undefined"
